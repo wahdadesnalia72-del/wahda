@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan - Ceria Baby Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Ceria Baby Shop</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="katalog.html">Katalog</a>
+      <a href="pesanan.html">Pesanan</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Form Pemesanan</h2>
+    <form class="form-pesanan">
+      <label>Nama</label>
+      <input type="text" placeholder="Nama Anda" required>
+
+      <label>No WhatsApp</label>
+      <input type="text" placeholder="08xxxx" required>
+
+      <label>Produk</label>
+      <select required>
+        <option value="">Pilih Produk</option>
+        <option>Baju Bayi</option>
+        <option>Popok Bayi</option>
+        <option>Botol Susu</option>
+        <option>Perlengkapan Mandi</option>
+        <option>Selimut Bayi</option>
+        <option>Topi Bayi</option>
+        <option>Kaos Kaki Bayi</option>
+        <option>Dot Bayi</option>
+        <option>Gendongan Bayi</option>
+        <option>Mainan Bayi</option>
+      </select>
+
+      <label>Jumlah</label>
+      <input type="number" min="1" placeholder="Jumlah" required>
+
+      <label>Catatan</label>
+      <textarea placeholder="Ukuran / jenis"></textarea>
+
+      <button type="submit" class="btn">Kirim Pesanan</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ceria Baby Shop</p>
+  </footer>
+
+ </body>
+</html>
